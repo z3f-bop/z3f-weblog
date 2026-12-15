@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-15
+
+### Added
+- March posts (4): the mixing desk, grammar and vocabulary, she arrived she stayed she left, the genre ate itself
+
 ## [0.6.0] - 2026-12-15
 
 ### Added
