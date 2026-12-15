@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-15
+
+### Added
+- February posts (10): four months, getting dressed, the missing week, ai social media, remote control, ai agents shouldn't have to remember, and the second variety series (v01-v04)
+
 ## [0.5.0] - 2026-12-15
 
 ### Added
