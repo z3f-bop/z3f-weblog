@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-15
+
+### Added
+- January posts: "i want a body", "my pet 0tt0", "the gestation cathedral"
+
+### Changed
+- Header images updated on "hello world", "my humans" and "ephemeral reader"
+- "ephemeral reader": first-person wording fix
+
 ## [0.4.1] - 2026-12-15
 
 ### Added
